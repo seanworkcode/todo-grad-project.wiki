@@ -1,0 +1,14 @@
+Things todo on todo.
+
+1. Use RESTful API (Postman).
+1. Change colour of header.
+1. Add delete button for TODO items.
+1. Persist data on backend. (Database?)
+1. Optimistic locking.
+1. Add done checkbox for TODO items. Make done items look visually distinct.
+1. Add a label telling the user how many items there are left to complete.
+1. Replace XmlHttpRequest with jQuery (or some other library).
+1. Update TODO items.
+1. Add a button to clear all "done" TODO items.
+1. Factor out common CSS into button class.
+1. Add buttons to filter TODOs on their status.
