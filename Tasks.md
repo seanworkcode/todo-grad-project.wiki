@@ -14,5 +14,6 @@ Things todo on todo.
 1. Add buttons to filter TODOs on their status (all, done, completed).
 1. Poll the server for updates.
 1. Add a way for the user to edit the title of a TODO item.
+1. Make it pretty.
 1. [Stretch] Create the concept of a todo list, and add UI for selecting list.
 1. [Stretch] Add history tokens for navigation.
