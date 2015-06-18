@@ -1,8 +1,11 @@
 Things todo on todo.
 
+This list should include a task that touches every bit of existing infrastructure in the project.
+
 1. Use RESTful API (Postman).
 1. Change colour of header.
 1. Add some library to project (backend, using npm).
+1. Add a grunt task.
 1. Add delete button for TODO items.
 1. Persist data on backend. (Database?)
 1. Optimistic locking.
