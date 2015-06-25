@@ -8,4 +8,4 @@
 1. Go to your account settings on CircleCI and paste in your Heroku API key. https://circleci.com/account/heroku
 1. Go to your project's settings on CircleCI, go to "Heroku Deployment" and click "Add Heroku Deploy User".
 1. Edit `circle.yml` and change line 8, the name of the Heroku app to deploy to, from `todo-grad-project` to the name you entered when you created the Heroku app (e.g. `todo-grad-project-dave`).
-1. When you commit your changes to `circle.yml`, it should automatically trigger a build on CircleCI and then deploy to Heroku. When the deployment completes you should be able to access your app at https://todo-grad-project-<name>.herokuapp.com/
+1. When you commit your changes to `circle.yml`, it should automatically trigger a build on CircleCI and then deploy to Heroku. When the deployment completes you should be able to access your app at `https://todo-grad-project-<name>.herokuapp.com/`
