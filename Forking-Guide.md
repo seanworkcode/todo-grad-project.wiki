@@ -3,7 +3,7 @@
 1. Sign into CircleCI with your GitHub account. https://circleci.com
 1. Add your fork as a new project on CircleCI.
 1. Create an account on Heroku if you don't have one already. https://signup.heroku.com/
-1. Add a new app on Heroku called `todo-grad-project-<name>`. Replace `<name>` with a unique id for you.
+1. Add a new app on Heroku called `todo-grad-project-<name>`. Replace `<name>` with a unique id for you. E.g. `todo-grad-project-dave`.
 1. Go to your account settings on Heroku and copy your API key. https://dashboard.heroku.com/account
 1. Go to your account settings on CircleCI and paste in your Heroku API key. https://circleci.com/account/heroku
 1. Go to your project's settings on CircleCI, go to "Heroku Deployment" and click "Add Heroku Deploy User".
