@@ -1,5 +1,5 @@
 1. Create a GitHub account if you don't have one already. https://github.com/join
-1. Fork [todo-grad-project](https://github.com/joebandenburg/todo-grad-project).
+1. Fork [todo-grad-project](https://github.com/joebandenburg/todo-grad-project) by clicking the "Fork" button on the project page.
 1. Sign into CircleCI with your GitHub account. https://circleci.com
 1. Add your fork as a new project on CircleCI.
 1. Create an account on Heroku if you don't have one already. https://signup.heroku.com/
