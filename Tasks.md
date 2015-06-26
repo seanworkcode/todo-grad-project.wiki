@@ -2,9 +2,17 @@ Things todo on todo.
 
 This list should include a task that touches every bit of existing infrastructure in the project.
 
-1. Use RESTful API (Postman).
+1. Play with the REST API.
+  1. Add a TODO item via the API.
+    * Resource: Postman Chrome App.
+  1. Get the list of TODOs via the API.
+  1. Delete your TODO item via the API.
+  1. Get the list again to check the item was deleted.
 1. Change colour of header.
-1. Add some library to project (backend, using npm).
+1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
+  * Resource: npm tutorial
+  * Resource: underscore docs
+  * Add the `underscore` library as a dependency for the server. (backend, using npm).
 1. Add a grunt task.
 1. Add delete button for TODO items.
 1. Persist data on backend. (Database?)
