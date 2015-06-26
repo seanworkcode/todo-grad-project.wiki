@@ -15,9 +15,10 @@ This list should include a task that touches every bit of existing infrastructur
   * Resource: npm tutorial
   * Resource: underscore docs
   * Add the `underscore` library as a dependency for the server. (backend, using npm).
-1. Give each TODO item in the UI a delete button.
+1. Add the ability for users to delete TODO items.
+  * Give each TODO item in the UI a delete button. Use JavaScript to add a `button` element and attach it to the `li` element.
   * Make the delete button call the server API.
-  * Resource: JavaScript events
+  * Resource: JavaScript events.
   * Add some style for the delete button.
   * Refresh the list of TODO items when the response comes back.
   * Handle the case that the request fails.
@@ -31,14 +32,22 @@ This list should include a task that touches every bit of existing infrastructur
   * Add a complete button next to each TODO item.
   * Make the complete button call the update API setting the `isComplete` field to `true`.
   * Check the `isComplete` field and change the style of the TODO item based on its value.
-1. Persist data on backend. (Database?)
-1. Optimistic locking.
-1. Add done checkbox for TODO items. Make done items look visually distinct.
 1. Add a label telling the user how many items there are left to complete.
-1. Replace XmlHttpRequest with jQuery (or some other library).
-1. Add a button to clear all "done" TODO items.
+  * Add a `<div>` between the header and first section in the HTML.
+  * Give the `<div>` the `id` of `count-label`.
+  * Store the DOM element for the `<div>` at the top of `main.js` using `document.getElementById`.
+  * Update the `textContent` of the DOM element whenever we refresh the TODO list.
+1. Add a button to delete all complete TODO items.
+1. Make the buttons in the app follow a consistent style.
+  * Add a `button` class to the CSS file.
+  * Apply the `button` class to the various buttons in the HTML file.
+  * Resource: Classes in HTML.
+  * Make buttons have rounded corners.
+  * Resource: border-radius guide.
+  * Give buttons a drop-shadow.
+  * Resource: drop-shadow guide
+1. Replace `XmlHttpRequest` with .
 1. Add a grunt task.
-1. Factor out common CSS into button class.
 1. Add buttons to filter TODOs on their status (all, done, completed).
 1. Poll the server for updates.
 1. Add a way for the user to edit the title of a TODO item.
@@ -47,3 +56,4 @@ This list should include a task that touches every bit of existing infrastructur
 1. [Stretch] Add history tokens for navigation.
 1. Change the favicon.
 1. Break out the JavaScript into two files.
+1. Optimistic locking.
