@@ -17,8 +17,13 @@ Note, however, that if you make a change to the server's code, you'll need to re
   1. Delete your TODO item via the API.
   1. Get the list again to check the item was deleted.
 1. Change the colour of header. Commit your change and make sure it's deployed to Heroku.
+  * Install Chrome. (Just kidding, you've done this already, right?)
+  * Use the Chrome developer tools (`F12`) and inspect the header.
+  * Change the colour directly in the tools and see the page update.
+  * Once you're happy, copy the colour into the CSS file in a text editor.
   * Resource: Git tutorial
   * Resource: CSS introduction
+  * Resource: Chrome developer tools
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
   * Resource: npm tutorial
   * Resource: underscore docs
