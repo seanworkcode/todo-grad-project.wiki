@@ -76,5 +76,6 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Resource: How grunt works
 1. Add a grunt task, `watch`, to watch for any file changes in `server/` and restart the server.
 1. Make the UI pretty.
+  * Resource: How to make `li`s look good
   * Resource: Cool CSS things
   * Resource: CSS animation
