@@ -21,3 +21,4 @@ This list should include a task that touches every bit of existing infrastructur
 1. Make it pretty. Use animation!
 1. [Stretch] Create the concept of a todo list, and add UI for selecting list.
 1. [Stretch] Add history tokens for navigation.
+1. Change the favicon.
