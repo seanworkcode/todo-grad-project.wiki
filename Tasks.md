@@ -13,7 +13,7 @@ Note, however, that if you make a change to the server's code, you'll need to re
 1. Play with the REST API.
   1. Add a TODO item via the API.
     * Getting started guide: https://www.getpostman.com/docs
-    * http://www.restapitutorial.com/
+    * RESTful tutorial: http://www.restapitutorial.com/
   1. Get the list of TODOs via the API.
   1. Delete your TODO item via the API.
   1. Get the list again to check the item was deleted.
