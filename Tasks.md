@@ -22,7 +22,7 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Use the Chrome developer tools (`F12`) and inspect the header.
   * Change the colour directly in the tools and see the page update.
   * Once you're happy, copy the colour into the CSS file in a text editor.
-  * Resource: Git tutorial
+  * Git book: http://git-scm.com/book/en/v2
   * Resource: CSS introduction
   * Resource: Chrome developer tools
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
