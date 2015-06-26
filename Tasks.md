@@ -6,6 +6,8 @@ $ node server
 ```
 in a terminal window.
 
+Note, however, that if you make a change to the server's code, you'll need to restart the server. You can stop the server by pressing `Ctrl-C`.
+
 ## Tasks
 
 1. Play with the REST API.
