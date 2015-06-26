@@ -1,6 +1,12 @@
-Things todo on todo.
+## Running an instance locally
 
-This list should include a task that touches every bit of existing infrastructure in the project.
+For development, you'll want to run a local version of the server so that you can test your changes immediately. To do this, simply run
+```
+$ node server
+```
+in a terminal window.
+
+## Tasks
 
 1. Play with the REST API.
   1. Add a TODO item via the API.
@@ -49,9 +55,14 @@ This list should include a task that touches every bit of existing infrastructur
   * Give buttons a drop-shadow.
   * Resource: drop-shadow guide.
 1. Add buttons to filter TODOs on their status (all, active, completed).
-1. Replace `XmlHttpRequest` with .
-1. Add a grunt task.
+1. Replace `XmlHttpRequest` with jQuery.
+  * Import jQuery as a `<script>` tag.
+  * Resource: https://code.jquery.com/
+  * Replace `XmlHttpRequest` with `$.ajax`.
+  * Resource: jquery.ajax tutorial.
 1. Poll the server for updates.
+  * Resource: `setInterval`
+1. Add a grunt task.
 1. Add a way for the user to edit the title of a TODO item.
 1. Make it pretty. Use animation!
 1. [Stretch] Create the concept of a todo list, and add UI for selecting list.
