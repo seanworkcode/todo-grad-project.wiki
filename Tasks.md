@@ -8,20 +8,36 @@ This list should include a task that touches every bit of existing infrastructur
   1. Get the list of TODOs via the API.
   1. Delete your TODO item via the API.
   1. Get the list again to check the item was deleted.
-1. Change colour of header.
+1. Change the colour of header. Commit your change and make sure it's deployed to Heroku.
+  * Resource: Git tutorial
+  * Resource: CSS introduction
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
   * Resource: npm tutorial
   * Resource: underscore docs
   * Add the `underscore` library as a dependency for the server. (backend, using npm).
-1. Add a grunt task.
-1. Add delete button for TODO items.
+1. Give each TODO item in the UI a delete button.
+  * Make the delete button call the server API.
+  * Resource: JavaScript events
+  * Add some style for the delete button.
+  * Refresh the list of TODO items when the response comes back.
+  * Handle the case that the request fails.
+1. Add the ability to update TODO items via the API.
+  * Resource: Updates in REST. (PUTs)
+  * It should return 200 if successful.
+  * If the item id does not exist, it should return 404.
+  * Add tests for your new function.
+1. Add the ability for users to mark TODO items as complete.
+  * Add an `isComplete` field to new TODO items that is set to `false`.
+  * Add a complete button next to each TODO item.
+  * Make the complete button call the update API setting the `isComplete` field to `true`.
+  * Check the `isComplete` field and change the style of the TODO item based on its value.
 1. Persist data on backend. (Database?)
 1. Optimistic locking.
 1. Add done checkbox for TODO items. Make done items look visually distinct.
 1. Add a label telling the user how many items there are left to complete.
 1. Replace XmlHttpRequest with jQuery (or some other library).
-1. Update TODO items.
 1. Add a button to clear all "done" TODO items.
+1. Add a grunt task.
 1. Factor out common CSS into button class.
 1. Add buttons to filter TODOs on their status (all, done, completed).
 1. Poll the server for updates.
