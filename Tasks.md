@@ -26,6 +26,7 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Resource: Chrome developer tools
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
   * Resource: npm tutorial
+  * Resource: require tutorial
   * Resource: underscore docs
   * Add the `underscore` library as a dependency for the server. (backend, using npm).
 1. Add the ability for users to delete TODO items.
@@ -45,6 +46,8 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Add a complete button next to each TODO item.
   * Make the complete button call the update API setting the `isComplete` field to `true`.
   * Check the `isComplete` field and change the style of the TODO item based on its value.
+1. Remove flickering in the UI.
+  * Only remove TODO items when the request is complete.
 1. Add a label telling the user how many items there are left to complete.
   * Add a `<div>` between the header and first section in the HTML.
   * Give the `<div>` the `id` of `count-label`.
@@ -68,12 +71,9 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Replace `XmlHttpRequest` with `$.ajax`.
   * Resource: jquery.ajax tutorial.
 1. Poll the server for updates.
-  * Resource: `setInterval`
-1. Add a grunt task.
-1. Add a way for the user to edit the title of a TODO item.
-1. Make it pretty. Use animation!
-1. [Stretch] Create the concept of a todo list, and add UI for selecting list.
-1. [Stretch] Add history tokens for navigation.
-1. Change the favicon.
-1. Break out the JavaScript into two files.
-1. Optimistic locking.
+  * Resource: `setInterval`.
+1. Add a grunt task, `serve`, to run the server.
+1. Add a grunt task, `watch`, to watch for any file changes in `server/` and restart the server.
+1. Make the UI pretty.
+  * Resource: Cool CSS things
+  * Resource: CSS animation
