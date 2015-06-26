@@ -23,7 +23,7 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Change the colour directly in the tools and see the page update.
   * Once you're happy, copy the colour into the CSS file in a text editor.
   * Git book: http://git-scm.com/book/en/v2
-  * Resource: CSS introduction
+  * CSS course: http://www.codecademy.com/courses/web-beginner-en-TlhFi/0/1
   * Resource: Chrome developer tools
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
   * Resource: npm tutorial
