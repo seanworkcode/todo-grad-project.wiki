@@ -37,7 +37,9 @@ This list should include a task that touches every bit of existing infrastructur
   * Give the `<div>` the `id` of `count-label`.
   * Store the DOM element for the `<div>` at the top of `main.js` using `document.getElementById`.
   * Update the `textContent` of the DOM element whenever we refresh the TODO list.
-1. Add a button to delete all complete TODO items.
+  * Remember, you should only count items that aren't complete.
+1. Add a button, "Delete completed", to delete all complete TODO items.
+  * Only show the button if there are complete items.
 1. Make the buttons in the app follow a consistent style.
   * Add a `button` class to the CSS file.
   * Apply the `button` class to the various buttons in the HTML file.
@@ -45,10 +47,10 @@ This list should include a task that touches every bit of existing infrastructur
   * Make buttons have rounded corners.
   * Resource: border-radius guide.
   * Give buttons a drop-shadow.
-  * Resource: drop-shadow guide
+  * Resource: drop-shadow guide.
+1. Add buttons to filter TODOs on their status (all, active, completed).
 1. Replace `XmlHttpRequest` with .
 1. Add a grunt task.
-1. Add buttons to filter TODOs on their status (all, done, completed).
 1. Poll the server for updates.
 1. Add a way for the user to edit the title of a TODO item.
 1. Make it pretty. Use animation!
