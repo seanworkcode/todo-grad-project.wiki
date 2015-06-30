@@ -1,1 +1,1 @@
-Welcome to the todo-grad-project wiki!
+Start with the [[Forking Guide]] and then the [[Tasks]].
