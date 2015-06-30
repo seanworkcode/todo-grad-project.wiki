@@ -66,11 +66,10 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Give buttons a drop-shadow.
   * Resource: drop-shadow guide.
 1. Add buttons to filter TODOs on their status (all, active, completed).
-1. Replace `XmlHttpRequest` with jQuery.
-  * Import jQuery as a `<script>` tag.
-  * Resource: https://code.jquery.com/
-  * Replace `XmlHttpRequest` with `$.ajax`.
-  * Resource: jquery.ajax tutorial.
+1. Replace `XmlHttpRequest` with the newer Fetch API.
+  * Import fetch polyfill.
+  * Resource: Fetch API
+  * Resource: Promises introduction
 1. Poll the server for updates.
   * Resource: `setInterval`.
 1. Add a grunt task, `serve`, to run the server.
