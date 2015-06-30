@@ -68,6 +68,7 @@ Note, however, that if you make a change to the server's code, you'll need to re
 1. Add buttons to filter TODOs on their status (all, active, completed).
 1. Replace `XmlHttpRequest` with the newer Fetch API.
   * Import fetch polyfill.
+  * Resource: Polyfill explanantion
   * Resource: Fetch API
   * Resource: Promises introduction
 1. Poll the server for updates.
