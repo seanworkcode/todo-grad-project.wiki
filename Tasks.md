@@ -31,10 +31,11 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Commit your change and make sure it's deployed to Heroku.
     * [Git book](http://git-scm.com/book/en/v2)
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
-  * [NPM tutorial](http://www.sitepoint.com/beginners-guide-node-package-manager/)
-  * Resource: require tutorial
-  * Resource: underscore docs
-  * Add the `underscore` library as a dependency for the server. (backend, using npm).
+  * Add Underscore.js as a dependency
+    * [NPM tutorial](http://www.sitepoint.com/beginners-guide-node-package-manager/)
+  * Import `_` into `server.js`
+    * [How to use `require`](http://nodeguide.com/beginner.html#the-module-system)
+  * [`_.find` documentation](http://underscorejs.org/#find)
 1. Add the ability for users to delete TODO items.
   * Give each TODO item in the UI a delete button. Use JavaScript to add a `button` element and attach it to the `li` element.
   * Make the delete button call the server API.
