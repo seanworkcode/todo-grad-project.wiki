@@ -16,22 +16,22 @@ Note, however, that if you make a change to the server's code, you'll need to re
 
 1. Play with the REST API.
   1. Add a TODO item via the API.
-    * Getting started guide: https://www.getpostman.com/docs
-    * RESTful tutorial: http://www.restapitutorial.com/
+    * [Install the Postman app](https://www.getpostman.com/docs)
+    * [RESTful tutorial](http://www.restapitutorial.com/)
   1. Get the list of TODOs via the API.
   1. Delete your TODO item via the API.
   1. Get the list again to check the item was deleted.
 1. Change the colour of header.
   * Install Chrome. (Just kidding, you've done this already, right?)
   * Use the Chrome developer tools (`F12`) and inspect the header.
-    * Chrome developer tools guide: https://developer.chrome.com/devtools
+    * [Chrome developer tools guide](https://developer.chrome.com/devtools)
   * Change the colour directly in the tools and see the page update.
-    * CSS tutorial: https://css-tricks.com/video-screencasts/58-html-css-the-very-basics/
+    * [CSS tutorial](https://css-tricks.com/video-screencasts/58-html-css-the-very-basics/)
   * Once you're happy, copy the colour into the CSS file in a text editor.
   * Commit your change and make sure it's deployed to Heroku.
-    * Git book: http://git-scm.com/book/en/v2
+    * [Git book](http://git-scm.com/book/en/v2)
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
-  * Resource: npm tutorial
+  * [NPM tutorial](http://www.sitepoint.com/beginners-guide-node-package-manager/)
   * Resource: require tutorial
   * Resource: underscore docs
   * Add the `underscore` library as a dependency for the server. (backend, using npm).
