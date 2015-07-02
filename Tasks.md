@@ -8,6 +8,11 @@ npm install -g grunt-cli
 ```
 in a terminal window.
 
+You'll also need to install the project's dependencies. Simply run
+```
+npm install
+```
+
 ## Running an instance locally
 
 For development, you'll want to run a local version of the server so that you can test your changes immediately. To do this, run
