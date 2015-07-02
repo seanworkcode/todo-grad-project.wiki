@@ -1,6 +1,10 @@
+## Prerequisites
+
+Install [Node.js](https://nodejs.org/) and [Git](https://git-scm.com/downloads). When installing Git for Windows, it'll ask you lots of questions. Don't worry, the defaults are fine.
+
 ## Running an instance locally
 
-For development, you'll want to run a local version of the server so that you can test your changes immediately. To do this, simply run
+For development, you'll want to run a local version of the server so that you can test your changes immediately. To do this, run
 ```
 $ node server
 ```
