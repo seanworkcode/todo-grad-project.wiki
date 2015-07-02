@@ -2,6 +2,12 @@
 
 Install [Node.js](https://nodejs.org/) and [Git](https://git-scm.com/downloads). When installing Git for Windows, it'll ask you lots of questions. Don't worry, the defaults are fine.
 
+Once you have Node.js, you'll want to install the grunt command line interface globally. Grunt is a task runner. Read their [getting started](http://gruntjs.com/getting-started) guide for more details. To install, run
+```
+npm install -g grunt-cli
+```
+in a terminal window.
+
 ## Running an instance locally
 
 For development, you'll want to run a local version of the server so that you can test your changes immediately. To do this, run
@@ -62,20 +68,19 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Only show the button if there are complete items.
 1. Make the buttons in the app follow a consistent style.
   * Add a `button` class to the CSS file.
+    * [Classes and IDs in CSS](https://css-tricks.com/the-difference-between-id-and-class/)
   * Apply the `button` class to the various buttons in the HTML file.
-  * Resource: Classes in HTML.
   * Make buttons have rounded corners.
-  * Resource: border-radius guide.
+    * [`border-radius` guide](https://css-tricks.com/almanac/properties/b/border-radius/)
   * Give buttons a drop-shadow.
-  * Resource: drop-shadow guide.
+    * [`drop-shadow` guide](https://css-tricks.com/snippets/css/css-box-shadow/)
 1. Add buttons to filter TODOs on their status (all, active, completed).
 1. Replace `XmlHttpRequest` with the newer Fetch API.
-  * Import fetch polyfill.
-  * Resource: Polyfill explanantion
-  * Resource: Fetch API
-  * Resource: Promises introduction
+  * Install and include the [fetch polyfill](https://github.com/github/fetch) in `index.html`.
+    * [What is a polyfill?](https://remysharp.com/2010/10/08/what-is-a-polyfill)
+  * [Introduction to fetch](https://developers.google.com/web/updates/2015/03/introduction-to-fetch?hl=en)
 1. Poll the server for updates.
-  * Resource: `setInterval`.
+  * [How timers work](http://ejohn.org/blog/how-javascript-timers-work/)
 1. Add a grunt task, `serve`, to run the server.
   * Resource: How grunt works
 1. Add a grunt task, `watch`, to watch for any file changes in `server/` and restart the server.
