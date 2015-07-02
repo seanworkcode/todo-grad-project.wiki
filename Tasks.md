@@ -51,9 +51,7 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Add an `isComplete` field to new TODO items that is set to `false`.
   * Add a complete button next to each TODO item.
   * Make the complete button call the update API setting the `isComplete` field to `true`.
-  * Check the `isComplete` field and change the style of the TODO item based on its value.
-1. Remove flickering in the UI.
-  * Only remove TODO items when the request is complete.
+  * Update the code that displays TODO items to check the `isComplete` field and change the style of the TODO item.
 1. Add a label telling the user how many items there are left to complete.
   * Add a `<div>` between the header and first section in the HTML.
   * Give the `<div>` the `id` of `count-label`.
