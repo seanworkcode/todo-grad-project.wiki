@@ -44,10 +44,9 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Refresh the list of TODO items when the response comes back.
   * Handle the case that the request fails.
 1. Add the ability to update TODO items via the API.
-  * Resource: Updates in REST. (PUTs)
+  * [Updates in REST](http://restcookbook.com/HTTP%20Methods/put-vs-post/)
   * It should return 200 if successful.
-  * If the item id does not exist, it should return 404.
-  * Add tests for your new function.
+  * You should decide what to do if the resource didn't previously exist. Should it create the resource (201) or tell the caller that the resource doesn't exist (404)?
 1. Add the ability for users to mark TODO items as complete.
   * Add an `isComplete` field to new TODO items that is set to `false`.
   * Add a complete button next to each TODO item.
