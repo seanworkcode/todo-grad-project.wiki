@@ -4,13 +4,13 @@ Install [Node.js](https://nodejs.org/) and [Git](https://git-scm.com/downloads).
 
 Once you have Node.js, you'll want to install the grunt command line interface globally. Grunt is a task runner. Read their [getting started](http://gruntjs.com/getting-started) guide for more details. To install, run
 ```
-npm install -g grunt-cli
+$ npm install -g grunt-cli
 ```
 in a terminal window.
 
-You'll also need to install the project's dependencies. Simply run
+You'll also need to install the project's dependencies. Run
 ```
-npm install
+$ npm install
 ```
 
 ## Running an instance locally
