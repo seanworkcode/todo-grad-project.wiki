@@ -38,8 +38,8 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * [`_.find` documentation](http://underscorejs.org/#find)
 1. Add the ability for users to delete TODO items.
   * Give each TODO item in the UI a delete button. Use JavaScript to add a `button` element and attach it to the `li` element.
-  * Make the delete button call the server API.
-  * Resource: JavaScript events.
+  * Make the delete button calls the server API.
+    * [`onclick` event handler](https://developer.mozilla.org/en/docs/Web/API/GlobalEventHandlers/onclick)
   * Add some style for the delete button.
   * Refresh the list of TODO items when the response comes back.
   * Handle the case that the request fails.
