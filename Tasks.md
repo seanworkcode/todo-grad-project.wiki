@@ -58,6 +58,7 @@ Note, however, that if you make a change to the server's code, you'll need to re
 1. Add the ability to update TODO items via the API.
   * [Updates in REST](http://restcookbook.com/HTTP%20Methods/put-vs-post/)
   * It should return 200 if successful.
+    * [HTTP Status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Response_codes)
   * You should decide what to do if the resource didn't previously exist. Should it create the resource (201) or tell the caller that the resource doesn't exist (404)?
 1. Add the ability for users to mark TODO items as complete.
   * Add an `isComplete` field to new TODO items that is set to `false`.
