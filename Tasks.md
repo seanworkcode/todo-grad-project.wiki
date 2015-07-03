@@ -12,7 +12,7 @@ You'll also need to install the project's dependencies. Run
 ```
 $ npm install
 ```
-from the projects root folder.
+from the project's root folder.
 
 ## Running an instance locally
 
