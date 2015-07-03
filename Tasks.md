@@ -88,6 +88,6 @@ Note, however, that if you make a change to the server's code, you'll need to re
 1. Poll the server for updates.
   * [How timers work](http://ejohn.org/blog/how-javascript-timers-work/)
 1. Add a grunt task, `serve`, to run the server.
-  * [Grunt getting started guide](http://gruntjs.com/getting-started]
+  * [Grunt getting started guide](http://gruntjs.com/getting-started)
 1. Add a grunt task, `watch`, to watch for any file changes in `server/` and restart the server.
 1. Make the UI pretty. Impress us :smiley:
