@@ -14,6 +14,8 @@ $ npm install
 ```
 from the project's root folder.
 
+To run the tests, you'll need Chrome and the latest version of the Selenium [Chromedriver](http://chromedriver.storage.googleapis.com/index.html). Put the Chromedriver somewhere on your PATH (I put it in `C:\Windows\System32`).
+
 ## Running an instance locally
 
 For development, you'll want to run a local version of the server so that you can test your changes immediately. To do this, run
