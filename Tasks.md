@@ -44,12 +44,15 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Once you're happy, copy the colour into the CSS file in a text editor.
   * Commit your change and make sure it's deployed to Heroku.
     * [Git book](http://git-scm.com/book/en/v2)
+    * Don't forget to check the build's progress on CircleCI. You'll get an email notification if the build fails.
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
   * Add Underscore.js as a dependency
     * [NPM tutorial](http://www.sitepoint.com/beginners-guide-node-package-manager/)
   * Import `_` into `server.js`
     * [How to use `require`](http://nodeguide.com/beginner.html#the-module-system)
   * [`_.find` documentation](http://underscorejs.org/#find)
+  * Run `grunt` to check that the tests still pass.
+    * You'll want to run `grunt` often to make sure you're not breaking the build.
 1. Add the ability for users to delete TODO items.
   * Give each TODO item in the UI a delete button. Use JavaScript to add a `button` element and attach it to the `li` element.
   * Make the delete button calls the server API.
@@ -57,6 +60,10 @@ Note, however, that if you make a change to the server's code, you'll need to re
   * Add some style for the delete button.
   * Refresh the list of TODO items when the response comes back.
   * Handle the case that the request fails.
+  * To keep the build passing, you'll need to add some end to end tests.
+    * The tests can be found in `tests/e2e.js`.
+    * [Selenium introduction](http://www.seleniumhq.org/docs/01_introducing_selenium.jsp)
+    * [Selenium JavaScript API](http://selenium.googlecode.com/git/docs/api/javascript/index.html)
 1. Add the ability to update TODO items via the API.
   * [Updates in REST](http://restcookbook.com/HTTP%20Methods/put-vs-post/)
   * It should return 200 if successful.
