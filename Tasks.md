@@ -28,6 +28,8 @@ Note, however, that if you make a change to the server's code, you'll need to re
 
 ## Tasks
 
+Remember to read the [[Rules]] before starting.
+
 1. Play with the REST API.
   1. Add a TODO item via the API.
     * [Install the Postman app](https://www.getpostman.com/docs)
