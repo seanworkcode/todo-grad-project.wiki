@@ -68,7 +68,7 @@ Remember to read the [[Rules]] before starting.
     * The tests can be found in `tests/e2e.js`.
     * [Selenium introduction](http://www.seleniumhq.org/docs/01_introducing_selenium.jsp)
     * [Selenium JavaScript API](http://selenium.googlecode.com/git/docs/api/javascript/index.html)
-1. Add the ability to update TODO items via the API.
+1. Add update functionality to the API. You don't need to change the UI to support updating.
   * [Updates in REST](http://restcookbook.com/HTTP%20Methods/put-vs-post/)
   * It should return 200 if successful.
     * [HTTP Status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Response_codes)
