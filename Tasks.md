@@ -45,6 +45,8 @@ Remember to read the [[Rules]] before starting.
     * [CSS tutorial](https://css-tricks.com/video-screencasts/58-html-css-the-very-basics/)
   * Once you're happy, copy the colour into the CSS file in a text editor.
   * Commit your change and make sure it's deployed to Heroku.
+    * [Interactive git tutorial](https://try.github.io)
+    * [Learn git branching](http://pcottle.github.io/learnGitBranching/)
     * [Git book](http://git-scm.com/book/en/v2)
     * Don't forget to check the build's progress on CircleCI. You'll get an email notification if the build fails.
 1. Replace `filter` with `_.find` in the `getTodo` function in `server.js`.
